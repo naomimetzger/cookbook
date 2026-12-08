@@ -8,7 +8,7 @@
   <img src="assets/previews/gridmat.gif" width="150" alt="Grid mat: your clip as a card on a cutting mat">
 </p>
 
-Tasteful edits for creators. Ten free editing recipes for your AI (Claude Code, ChatGPT Codex or any AI that can run commands on your computer) that edit like a real editor would: one effect at a time, no bouncing captions, no pop-ups everywhere. Preview, customise and copy prompts at [naomimetzger.com/cookbook](https://naomimetzger.com/cookbook).
+Tasteful edits for creators. Eleven free editing recipes for your AI (Claude Code, ChatGPT Codex or any AI that can run commands on your computer) that edit like a real editor would: one effect at a time, no bouncing captions, no pop-ups everywhere. Preview, customise and copy prompts at [naomimetzger.com/cookbook](https://naomimetzger.com/cookbook).
 
 ## Start here: your first video
 
@@ -75,8 +75,9 @@ Then cut your talking first, add one recipe per moment with plain talking in bet
 | <img src="assets/previews/printcutaway.gif" width="110" alt="Print cutaway preview"> | `/printcutaway` | On the line that matters, you become a moving dot-print cut-out on grid paper, with a pen ring round your head and big words landing as you say them. Made from your own footage |
 | <img src="assets/previews/photobehind.gif" width="110" alt="Photo behind preview"> | `/photobehind` | Proof photos pop in behind your head on the words that need them, one per beat |
 | <img src="assets/previews/gridmat.gif" width="110" alt="Grid mat preview"> | `/gridmat` | Your clip or photo as a card on a green cutting-mat grid (or blue, pink, cream, black) |
+| <img src="assets/previews/imagepop.gif" width="110" alt="Image pop preview"> | `/imagepop` | Pictures of the things you name (logos, app icons, products, photos) pop into a neat row on cream paper, one at a time, each landing on its word |
 
-These 10 recipes are free.
+These 11 recipes are free.
 
 ## Install
 
